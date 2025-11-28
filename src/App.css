@@ -1,0 +1,304 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  color: #646cff;
+}
+
+h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.players-screen,
+.spies-screen {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.input-group {
+  display: flex;
+  gap: 0.5rem;
+  width: 100%;
+  max-width: 400px;
+}
+
+.input-group input {
+  flex: 1;
+  padding: 0.75rem;
+  font-size: 1rem;
+  border: 2px solid #646cff;
+  border-radius: 8px;
+  background-color: #1a1a1a;
+  color: white;
+}
+
+.input-group input:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.input-group button {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  background-color: #646cff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.25s;
+}
+
+.input-group button:hover:not(:disabled) {
+  background-color: #535bf2;
+}
+
+.input-group button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.players-list {
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.player-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem;
+  background-color: #1a1a1a;
+  border: 2px solid #646cff;
+  border-radius: 8px;
+}
+
+.player-item span {
+  font-size: 1.1rem;
+}
+
+.remove-btn {
+  background-color: #ff4444;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+  font-size: 1.5rem;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+
+.remove-btn:hover {
+  background-color: #cc0000;
+}
+
+.next-btn,
+.start-btn,
+.back-btn,
+.reset-btn,
+.play-again-btn {
+  padding: 1rem 2rem;
+  font-size: 1.2rem;
+  background-color: #646cff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.25s;
+  margin-top: 1rem;
+}
+
+.next-btn:hover:not(:disabled),
+.start-btn:hover:not(:disabled),
+.reset-btn:hover,
+.play-again-btn:hover {
+  background-color: #535bf2;
+}
+
+.next-btn:disabled,
+.start-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.back-btn {
+  background-color: #888;
+}
+
+.back-btn:hover {
+  background-color: #666;
+}
+
+.finished-buttons {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+  width: 100%;
+  max-width: 400px;
+}
+
+.finished-buttons button {
+  flex: 1;
+}
+
+.spies-selector {
+  display: flex;
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.spies-selector button {
+  width: 80px;
+  height: 80px;
+  font-size: 2rem;
+  font-weight: bold;
+  border: 3px solid #646cff;
+  border-radius: 8px;
+  background-color: #1a1a1a;
+  color: white;
+  cursor: pointer;
+  transition: all 0.25s;
+}
+
+.spies-selector button:hover:not(:disabled) {
+  background-color: #646cff;
+  transform: scale(1.1);
+}
+
+.spies-selector button.active {
+  background-color: #646cff;
+  border-color: #535bf2;
+}
+
+.spies-selector button:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.info {
+  font-size: 1.1rem;
+  margin: 1rem 0;
+}
+
+.warning {
+  color: #ffaa00;
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+}
+
+.buttons {
+  display: flex;
+  gap: 1rem;
+  width: 100%;
+  max-width: 400px;
+}
+
+.buttons button {
+  flex: 1;
+}
+
+.player-turn-screen {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+}
+
+.player-name-display {
+  text-align: center;
+}
+
+.player-name-display h1 {
+  font-size: 4rem;
+  margin-bottom: 2rem;
+  color: white;
+}
+
+.hint {
+  font-size: 1.2rem;
+  color: #888;
+  margin-top: 2rem;
+}
+
+.player-info {
+  text-align: center;
+  padding: 2rem;
+  max-width: 500px;
+}
+
+.player-info h2 {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  color: white;
+}
+
+.role-display {
+  background-color: rgba(100, 108, 255, 0.1);
+  border: 2px solid #646cff;
+  border-radius: 12px;
+  padding: 2rem;
+  margin: 2rem 0;
+}
+
+.role-display p {
+  font-size: 1.3rem;
+  margin: 1rem 0;
+  color: white;
+}
+
+.role-display strong {
+  color: #646cff;
+  font-size: 1.5rem;
+}
+
+.spy-message {
+  color: #ff4444;
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-top: 1.5rem;
+}
+
+.place {
+  font-size: 1.5rem;
+}
+
+@media (max-width: 600px) {
+  .player-name-display h1 {
+    font-size: 2.5rem;
+  }
+  
+  .player-info h2 {
+    font-size: 1.8rem;
+  }
+  
+  .role-display p {
+    font-size: 1.1rem;
+  }
+}
