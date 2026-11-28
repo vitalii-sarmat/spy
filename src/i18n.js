@@ -94,8 +94,8 @@ export const rules = {
     {
       heading: 'Мета гри',
       items: [
-        'Звичайні гравці мають викрити шпигуна.',
-        'Шпигун має не видати себе й вгадати, де знаходяться всі інші.'
+        'Звичайні гравці мають вистежити всіх шпигунів.',
+        'Шпигуни мають не видати себе й вгадати локацію.'
       ]
     },
     {
@@ -103,37 +103,45 @@ export const rules = {
       items: [
         'Додайте від 3 до 8 гравців і виберіть кількість шпигунів (не більше половини гравців).',
         'Передавайте телефон по колу. Кожен гравець натискає на екран, щоб таємно побачити свою роль, і натискає ще раз, щоб приховати її та передати телефон далі.',
-        'Звичайні гравці бачать категорію та місце. Шпигун бачить лише категорію.'
+        'Усі гравці бачать категорію. Звичайні гравці бачать також локацію, а шпигун — ні.'
       ]
     },
     {
-      heading: 'Хід гри',
+      heading: '1. Коло запитань',
       items: [
-        'Гравці по черзі ставлять одне одному запитання про місце, звертаючись на ім\'я. Наприклад: «Як часто ти тут буваєш?» або «Що ти тут зазвичай робиш?».',
-        'Той, кому поставили запитання, відповідає і ставить наступне запитання іншому гравцеві (не тому, хто щойно питав його).',
-        'Відповідайте так, щоб показати, що знаєте місце, але не підказати його шпигунові.',
-        'Шпигун слухає уважно, відповідає обережно й намагається здогадатися, що це за місце.'
+        'Гравці по черзі ставлять запитання будь-якому іншому гравцеві, звертаючись на ім\'я. За одне коло кожен ставить одне запитання.',
+        'Відповідати можна лише «так», «ні» або одним із варіантів, названих у запитанні. Наприклад: «Тут тепло?» — «Так». «Сюди ходять удень чи вночі?» — «Вночі».',
+        'Питайте так, щоб перевірити інших, але не підказати локацію шпигунові.'
       ]
     },
     {
-      heading: 'Звинувачення',
+      heading: '2. Коло звинувачень',
       items: [
-        'Будь-якої миті гравець може звинуватити когось у шпигунстві. Якщо всі інші гравці погоджуються, звинувачений відкриває свою роль.',
-        'Якщо це шпигун — перемагають звичайні гравці (якщо шпигунів кілька, продовжуйте, доки не знайдете всіх).',
-        'Якщо звинуватили звичайного гравця — перемагає шпигун.'
+        'Після повного кола запитань гравці по черзі можуть звинуватити одного гравця й пояснити, чому саме його підозрюють.',
+        'Наприкінці кола відбувається голосування: кожен гравець віддає один голос за одного підозрюваного.',
+        'Гравець, який набрав найбільше голосів, вибуває й відкриває свою роль. Якщо голоси розділилися порівну, ніхто не вибуває.'
+      ]
+    },
+    {
+      heading: '3. Результат голосування',
+      items: [
+        'Якщо вибув звичайний гравець, гра продовжується без нього, починаючи з нового кола запитань.',
+        'Якщо вистежили шпигуна, він має останній шанс назвати локацію. Вгадав — шпигуни перемагають.',
+        'Не вгадав — шпигун вибуває. Якщо інших шпигунів немає, перемагають звичайні гравці; якщо є — гра продовжується з нового кола запитань.'
       ]
     },
     {
       heading: 'Хід шпигуна',
       items: [
-        'Шпигун може будь-якої миті зізнатися і назвати місце.',
-        'Вгадав — шпигун перемагає. Не вгадав — перемагають звичайні гравці.'
+        'Шпигун може будь-якої миті зізнатися й назвати локацію.',
+        'Вгадав — шпигуни перемагають. Не вгадав — шпигун вибуває (далі як у пункті 3).'
       ]
     },
     {
-      heading: 'Обмеження часу',
+      heading: 'Кінець гри',
       items: [
-        'Рекомендуємо грати раунд 8–10 хвилин. Коли час вийде, усі одночасно вказують на того, кого вважають шпигуном; вирішує більшість.'
+        'Звичайні гравці перемагають, коли в грі не лишилося жодного шпигуна і ніхто з них не вгадав локацію.',
+        'Шпигуни перемагають, якщо шпигун вгадав локацію (сам або після викриття) або якщо шпигунів у грі стало стільки ж, скільки звичайних гравців.'
       ]
     }
   ],
@@ -141,8 +149,8 @@ export const rules = {
     {
       heading: 'Goal',
       items: [
-        'Regular players must expose the spy.',
-        'The spy must stay hidden and figure out where everyone else is.'
+        'Regular players must track down all the spies.',
+        'The spies must stay hidden and guess the location.'
       ]
     },
     {
@@ -150,37 +158,45 @@ export const rules = {
       items: [
         'Add 3 to 8 players and choose the number of spies (at most half of the players).',
         'Pass the phone around. Each player taps the screen to secretly see their role, then taps again to hide it and pass the phone on.',
-        'Regular players see the category and the place. The spy sees only the category.'
+        'Everyone sees the category. Regular players also see the location; the spy does not.'
       ]
     },
     {
-      heading: 'Playing',
+      heading: '1. Question round',
       items: [
-        'Players take turns asking each other questions about the place, addressing someone by name. For example: "How often do you come here?" or "What do you usually do here?"',
-        'The player who was asked answers, then asks the next question to someone else (not the person who just asked them).',
-        'Answer in a way that proves you know the place without giving it away to the spy.',
-        'The spy listens carefully, answers vaguely and tries to work out the place.'
+        'Players take turns asking any other player a question, addressing them by name. Each player asks one question per round.',
+        'Answers may only be "yes", "no", or one of the options named in the question. For example: "Is it warm here?" — "Yes." "Do people come here by day or by night?" — "By night."',
+        'Ask questions that test the others without giving the location away to the spy.'
       ]
     },
     {
-      heading: 'Accusations',
+      heading: '2. Accusation round',
       items: [
-        'At any moment a player may accuse someone of being the spy. If all other players agree, the accused reveals their role.',
-        'If it is a spy, the regular players win (with several spies, keep going until all are found).',
-        'If a regular player was accused, the spy wins.'
+        'After a full question round, players take turns and may accuse one player, explaining why they suspect them.',
+        'At the end of the round everyone votes: each player casts one vote for one suspect.',
+        'The player with the most votes is out and reveals their role. If the vote is tied, nobody is out.'
+      ]
+    },
+    {
+      heading: '3. Vote result',
+      items: [
+        'If a regular player is voted out, the game continues without them, starting with a new question round.',
+        'If a spy is caught, they get one last chance to name the location. Correct guess — the spies win.',
+        'Wrong guess — the spy is out. If no spies remain, the regular players win; otherwise the game continues with a new question round.'
       ]
     },
     {
       heading: "The spy's move",
       items: [
-        'At any moment the spy may reveal themselves and name the place.',
-        'Correct guess — the spy wins. Wrong guess — the regular players win.'
+        'At any moment a spy may reveal themselves and name the location.',
+        'Correct guess — the spies win. Wrong guess — the spy is out (then as in step 3).'
       ]
     },
     {
-      heading: 'Time limit',
+      heading: 'End of the game',
       items: [
-        'We suggest 8–10 minutes per round. When time runs out, everyone points at the player they suspect at the same time; the majority decides.'
+        'Regular players win when no spies are left in the game and none of them guessed the location.',
+        'Spies win if a spy guesses the location (on their own move or after being caught), or if there are as many spies left as regular players.'
       ]
     }
   ]
